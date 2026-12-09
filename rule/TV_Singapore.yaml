@@ -40,7 +40,6 @@ payload:
   - DOMAIN-SUFFIX,aqfadtv.xyz
   - DOMAIN-SUFFIX,danng.me
   - DOMAIN-SUFFIX,tmdb.org
-  - DOMAIN-SUFFIX,nflxso.net
   - DOMAIN-SUFFIX,visionplus.id
   - DOMAIN-SUFFIX,wakutv.site
   - IP-CIDR,198.16.100.186/32
