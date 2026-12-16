@@ -369,6 +369,7 @@ payload:
   - DOMAIN-SUFFIX,qnnull.com
   - DOMAIN-SUFFIX,qnhot.com
   - DOMAIN-SUFFIX,qncool.com
+  - DOMAIN-SUFFIX,656819.xyz           # atvplayer 播放站（直连）
 
   # --- DOMAIN-KEYWORD 规则 ---
   - DOMAIN-KEYWORD,cjjd18
