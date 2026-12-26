@@ -12,6 +12,8 @@ payload:
   - DOMAIN-SUFFIX,cn2gias.uk
   # misty
   - DOMAIN-SUFFIX,misty.cx
+  # 4K-AV
+  - DOMAIN-SUFFIX,4k-av.com
   
   - DOMAIN,2pfdml.mobaiemby.site
   - DOMAIN,cc.coemn.com
